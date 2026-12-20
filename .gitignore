@@ -1,0 +1,7 @@
+.env
+traces.jsonl
+__pycache__/
+.venv/
+
+# demo video render intermediates
+video/*-silent.mp4

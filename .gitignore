@@ -5,3 +5,4 @@ __pycache__/
 
 # demo video render intermediates
 video/*-silent.mp4
+video/music.wav

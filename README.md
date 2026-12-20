@@ -30,6 +30,10 @@ in depth working as designed. One generic negation bug it exposed
 
 Full generated report: [EVAL_REPORT.md](EVAL_REPORT.md) · raw: `eval_report.json`
 
+**Demo video:** [`refundguard-demo.mp4`](refundguard-demo.mp4) — 93 s,
+1920×1080, animated walkthrough of the 5 tricky cases + eval results
+(script in `video/DEMO_SCRIPT.md`).
+
 ## Run it (no API key, no dependencies, Python 3.10+)
 
 ```bash

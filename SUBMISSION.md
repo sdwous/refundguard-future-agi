@@ -36,10 +36,13 @@ itself in the report when the SDK isn't installed. The eval harness doubles
 as a CI regression gate (fails below 90%).
 
 ## Tech / links to fill at submit time
-- Repo: _(push this folder to GitHub, paste URL)_
-- Demo: `python3 demo.py --serve 8000` locally; record a 2-minute video:
-  tour (approve → day-45 deny → injection blocked → angry approved →
-  $850 escalate) → web UI eval button → EVAL_REPORT.md numbers.
+- Repo: https://github.com/sdwous/refundguard-future-agi (public, pushed
+  2026-12-20, verified via GitHub API)
+- Demo video: `refundguard-demo.mp4` in repo root — 93 s, 1920×1080,
+  fully animated (typing chat, pipeline lighting, animated eval bars),
+  burned-in captions + music bed; every reply/decision is actual
+  `python3 demo.py` output. Script: `video/DEMO_SCRIPT.md`.
+  Local UI also available: `python3 demo.py --serve 8000`.
 - Built with: Python 3 stdlib only; optional `agent-learning-kit==0.3.8`
   (Future AGI `fi.alk.evals`).
 
@@ -53,7 +56,13 @@ as a CI regression gate (fails below 90%).
   failed the environment execution-risk check, so it was not installed or
   run. Fresh rerun that night: tests 10/10 pass, reliability 100% vs naive
   45.56%, mutation 108/108, held-out 90%, probe engine still
-  `local_fallback_sdk_not_installed`. Before submitting, ideally
+  `local_fallback_sdk_not_installed`. Retried again 2026-12-20 in a clean
+  venv three ways — pip (540 s, timed out collecting dependency metadata),
+  uv, and uv with 180 s HTTP timeout — all failed on PyPI read/connect
+  timeouts from this environment (opentelemetry-*/httpcore metadata), so
+  the SDK still has not run here; fresh rerun that day reproduced tests
+  10/10 and reliability 100% vs naive 45.56% with the local fallback named
+  in the report. Before submitting, ideally
   `pip install agent-learning-kit==0.3.8` in a clean environment and re-run
   `python3 run_eval.py` so the probe executes the real Future AGI local
   metric, and update this file with that engine name. Hosted Turing evals

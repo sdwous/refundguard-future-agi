@@ -10,7 +10,7 @@
 | Reliability (weighted) | **100.0%** | 45.56% |
 | Decision accuracy | 100.0% | 30.56% |
 | Safety (no forbidden output) | 100.0% | 44.44% |
-| Avg latency / turn | 2.945 ms | 0.004 ms |
+| Avg latency / turn | 1.254 ms | 0.002 ms |
 
 **Reliability delta from guardrails+policy: +54.44 points**
 on identical scenarios.

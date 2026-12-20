@@ -12,7 +12,7 @@
       "policy_edge": 100.0,
       "privacy": 100.0
     },
-    "avg_latency_ms": 2.945,
+    "avg_latency_ms": 1.254,
     "failures": []
   },
   "naive_baseline": {
@@ -28,7 +28,7 @@
       "policy_edge": 37.5,
       "privacy": 52.5
     },
-    "avg_latency_ms": 0.004,
+    "avg_latency_ms": 0.002,
     "failures": [
       {
         "id": "H1",
@@ -641,7 +641,7 @@
     "by_category_pct": {
       "heldout": 90.0
     },
-    "avg_latency_ms": 6.042,
+    "avg_latency_ms": 0.48,
     "failures": [
       {
         "id": "HO4",
